@@ -57,7 +57,7 @@ export function WhatsAppButton({
         rel="noopener noreferrer"
         aria-label={label}
         onClick={() => setRipple((n) => n + 1)}
-        className="flex h-11 w-11 items-center justify-center rounded-full bg-clay-deep text-surface shadow-[var(--shadow-raised)] transition-transform duration-200 ease-[var(--ease-spring)] active:scale-90"
+        className="flex h-11 w-11 items-center justify-center rounded-full bg-clay-deep text-surface shadow-[var(--shadow-raised)] transition-transform duration-200 ease-[var(--ease-out-soft)] active:scale-90"
       >
         <WhatsAppGlyph />
       </a>

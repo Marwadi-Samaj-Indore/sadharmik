@@ -114,7 +114,7 @@ export default async function PersonPage({
         {household && (
           <Link
             href={`/household/${household.id}`}
-            className="mt-1 inline-flex items-center gap-1 text-xs font-semibold text-clay-text underline-offset-2 hover:underline"
+            className="-mb-3 -mt-2 inline-flex items-center gap-1 py-3 text-xs font-semibold text-clay-text underline-offset-2 hover:underline"
           >
             {household.familyName}
           </Link>
@@ -394,7 +394,7 @@ export default async function PersonPage({
             action={
               <Link
                 href={`/household/${household.id}`}
-                className="text-xs font-semibold text-clay-text"
+                className="-my-3 py-3 text-xs font-semibold text-clay-text"
               >
                 View household
               </Link>

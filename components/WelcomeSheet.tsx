@@ -89,7 +89,7 @@ export function WelcomeSheet() {
           type="button"
           onClick={() => setOpen(false)}
           aria-label="Close"
-          className="absolute right-3.5 top-3.5 flex h-9 w-9 items-center justify-center rounded-full bg-cream-deep text-ink-soft transition-transform active:scale-90"
+          className="absolute right-2.5 top-2.5 flex h-11 w-11 items-center justify-center rounded-full bg-cream-deep text-ink-soft transition-transform active:scale-90"
         >
           <X size={ICON.sm} />
         </button>

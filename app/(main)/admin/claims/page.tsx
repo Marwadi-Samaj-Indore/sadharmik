@@ -142,7 +142,7 @@ export default async function ClaimsPage({
                 </p>
 
                 <details className="mt-2">
-                  <summary className="cursor-pointer text-xs font-semibold text-clay-text">
+                  <summary className="-my-1 cursor-pointer py-2.5 text-xs font-semibold text-clay-text">
                     Change
                   </summary>
                   <form action={setSignInLink.bind(null, p.id)} className="mt-2 space-y-2">

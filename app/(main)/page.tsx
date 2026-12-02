@@ -160,7 +160,7 @@ export default async function HomePage() {
               <p className="mt-1 line-clamp-3 text-sm leading-relaxed text-clay-ink/85">
                 {pinned.body}
               </p>
-              <p className="mt-2 text-xs text-clay-ink/70">
+              <p className="mt-2 text-xs text-clay-ink">
                 {pinned.authorName} · {relativeTime(pinned.createdAt)}
               </p>
             </Link>
@@ -286,7 +286,7 @@ export default async function HomePage() {
                   {committeeHead.name}
                 </p>
                 {committeeHead.role && (
-                  <p className="text-xs font-semibold text-clay-ink/80">
+                  <p className="text-xs font-semibold text-clay-ink">
                     {committeeHead.role}
                   </p>
                 )}

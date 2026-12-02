@@ -118,7 +118,6 @@
   /* Motion. Entrances ease out; exits are quicker than entrances, which is
      what makes an interface feel responsive rather than sluggish. */
   --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-spring: cubic-bezier(0.34, 1.4, 0.64, 1);
   --dur-fast: 140ms;
   --dur-base: 220ms;
   --dur-slow: 340ms;
@@ -648,8 +647,8 @@
   }
 }
 
-/* The RSVP count springs when it changes — confirmation you can feel.
-   Killed wholesale by the reduced-motion block below. */
+/* The RSVP count pops when it changes: confirmation you can feel. It eases
+   out rather than springing, and the reduced-motion block below drops it. */
 @keyframes count-pop {
   0% {
     transform: scale(1);
@@ -664,14 +663,14 @@
 
 .count-pop {
   display: inline-block;
-  animation: count-pop 260ms var(--ease-spring);
+  animation: count-pop 260ms var(--ease-out-soft);
 }
 
 /* The Wish-on-WhatsApp tap — the emotional core of Home, so it answers with
-   more than a colour change: the button springs back from the press while a
+   more than a colour change: the button settles back from the press while a
    single soft ring radiates and fades, like the tap left a ripple. One ring,
-   once, transform and opacity only. The reduced-motion block below collapses
-   it to nothing; the press still navigates, which is the real feedback. */
+   once, transform and opacity only. The reduced-motion block below drops
+   the ring; the press still navigates, which is the real feedback. */
 @keyframes wish-ring {
   0% {
     transform: scale(0.9);
@@ -729,14 +728,26 @@
 
 /* ------------------------------------------------------------ reduced motion */
 
+/* Movement goes; change stays. Setting every duration to zero used to remove
+   the feedback too: the saved toast, the active tab and pressed states just
+   snapped. Now nothing slides, scales or springs, but colour and opacity still
+   ease, so a member who asked for less motion still sees what changed. */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
   *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
+    transition-property: color, background-color, border-color, opacity, box-shadow,
+      fill, stroke !important;
     scroll-behavior: auto !important;
+  }
+
+  .rise {
+    animation-name: fade-in;
+  }
+
+  .count-pop,
+  .wish-ring {
+    animation: none;
   }
 
   .btn:active,

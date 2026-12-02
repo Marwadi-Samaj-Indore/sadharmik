@@ -66,7 +66,7 @@ export function BottomNav({ feedBadge = 0 }: { feedBadge?: number }) {
         {activeIndex >= 0 && (
           <span
             aria-hidden="true"
-            className="pointer-events-none absolute top-2 h-9 rounded-chip bg-clay-pale transition-transform duration-300 ease-[cubic-bezier(0.34,1.4,0.64,1)]"
+            className="pointer-events-none absolute top-2 h-9 rounded-chip bg-clay-pale transition-transform duration-300 ease-[var(--ease-out-soft)]"
             style={{
               width: `calc((100% - 1rem) / ${TABS.length})`,
               left: "0.5rem",
@@ -94,7 +94,7 @@ export function BottomNav({ feedBadge = 0 }: { feedBadge?: number }) {
                     <Icon
                       size={ICON.lg}
                       strokeWidth={active ? 2.4 : 1.9}
-                      className={`transition-all duration-300 ease-[cubic-bezier(0.34,1.4,0.64,1)] ${
+                      className={`transition-all duration-300 ease-[var(--ease-out-soft)] ${
                         active
                           ? "-translate-y-px scale-105 text-clay-ink"
                           : "text-ink-soft"

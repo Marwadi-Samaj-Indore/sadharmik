@@ -176,7 +176,7 @@ export default async function MePage() {
               <div className="mt-2 px-5">
                 <Link
                   href={`/me/household/${household.id}/add-member?from=me`}
-                  className="btn btn-secondary min-h-0 px-3.5 py-2 text-xs"
+                  className="btn btn-secondary min-h-11 px-3.5 py-2 text-xs"
                 >
                   <UserPlus size={ICON.xs} />
                   Add a family member
@@ -282,7 +282,7 @@ export default async function MePage() {
                 <span className="block font-display text-sm font-bold">
                   Admin panel
                 </span>
-                <span className="block text-xs text-clay-ink/80">
+                <span className="block text-xs text-clay-ink">
                   {db.issues.filter((i) => !i.resolved).length} items need attention
                 </span>
               </span>

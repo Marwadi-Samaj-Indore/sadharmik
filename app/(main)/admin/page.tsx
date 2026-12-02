@@ -211,7 +211,7 @@ export default async function AdminPage() {
               <div className="min-w-0 flex-1">
                 <Link
                   href={`/person/${person.id}`}
-                  className="block truncate text-sm font-semibold"
+                  className="-my-1 block truncate py-1 text-sm font-semibold"
                 >
                   {fullName(person)}
                 </Link>
